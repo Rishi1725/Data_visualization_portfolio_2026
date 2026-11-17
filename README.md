@@ -41,8 +41,22 @@ Design choice: I paired a donut chart of all 1,693 non-contactless cards with a 
 
 Adobe Digital Academy for Data storytelling Training completed: 11/02/2026
 
-
 AI use: Anthropic. (2026). Claude (Opus 5.5) [Large language model]. https://claude.ai. Used Nov 2, 2026, for logo design, page design ideas, and cross checking calculations. 
+
+
+6. November 16, 2026 · Product Pitch with Generative AI in Adobe Express
+
+Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a six-week first phase to plan the early replacement of 355 non-contactless cards before April 2027.
+
+[Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:2f2c718f-59ca-509b-8d2d-7913c413bc65?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
+
+[Pitch deck (PDF, click to download)](https://github.com/Rishi1725/Data_visualization_portfolio_2026/raw/main/adobe/nahar-product-pitch.pdf)
+
+Toughest objection: "Why spend $2,840 when these cards will renew on their own?" Slide 6 answers it: on the normal schedule the 355 cards trickle out at 32 to 55 a month through December 2027, while one April batch gets them to customers 4.2 months sooner on average for 20.97% of what a full replacement would cost.
+
+AI use: Claude (Anthropic, Claude Opus 5.5), Nov 8 and Nov 16, 2026, used to refine slide text, find the errors and typos, and review the deck.
+
+Training completed: 11/16/2026
 
 1. Introduction to Power BI
 
