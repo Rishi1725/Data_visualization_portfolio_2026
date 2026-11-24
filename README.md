@@ -58,6 +58,16 @@ AI use: Claude (Anthropic, Claude Opus 5.5), Nov 8 and Nov 16, 2026, used to ref
 
 Training completed: 11/16/2026
 
+7. November 23, 2026 · Brand Standard Application in Tableau
+
+Rebranded a public IMDb movie dashboard to IMDb brand standards, then built a brief for Dana Ruiz, VP of Advertising Sales: which two or three genres should lead next year's genre-targeted ad packages?
+
+[Tableau workbook](https://public.tableau.com/views/IMDbMovieTrends2000-2022ReleasesLanguagesGenresandRatings/IMDbMoviesDashboard)
+
+One thing I'd change: I would study how the data was structured before building any charts. The first-genre field turned out to be alphabetical, not the movie's main genre, so I had to rebuild my genre grouping halfway through.
+
+AI use: Claude (Anthropic) helped plan the explanatory chart, write Tableau calculated fields, and draft and proofread dashboard text against the IMDb writing rules, November 23, 2026.
+
 1. Introduction to Power BI
 
 Completion Date: September 29, 2026
