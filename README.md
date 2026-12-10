@@ -16,7 +16,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 ## 2. Featured Work
 
-### IMDb Movie Trends: Which Genres Should Lead Next Year's Ad Packages
+### 2.1 IMDb Movie Trends: Which Genres Should Lead Next Year's Ad Packages
 
 **Client:** Student project, not affiliated with IMDb · **For:** Dana Ruiz, VP of Advertising Sales · **Decision:** which two or three genres should lead next year's genre-targeted ad packages
 
@@ -28,9 +28,9 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **Built with:** Tableau (custom IMDb brand palette, Roboto typeface, contrast checking, navigation buttons), 105,199 movies from 2000 to 2022
 
-**Dashboard:** [View the IMDb dashboard on Tableau Public](https://public.tableau.com/app/profile/rishi.nahar/vizzes)
+**Dashboard:** [View the IMDb dashboard on Tableau Public](https://public.tableau.com/views/IMDbMovieTrends2000-2022ReleasesLanguagesGenresandRatings/IMDbMoviesDashboard)
 
-### Netflix Content Trends: Genre Mix, Production Hubs and Growth Markets
+### 2.2 Netflix Content Trends: Genre Mix, Production Hubs and Growth Markets
 
 **Client:** Independent project, September 2025
 
@@ -40,25 +40,23 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **Dashboard:** [View the Netflix dashboard on Tableau Public](https://public.tableau.com/views/NetflixProject_17581284905350/MainDashboard)
 
-### Card Portfolio Review: Contactless Readiness
+### 2.3 Wildcat Rewards Card Growth Analysis
 
-**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** which cards go in one early-replacement batch this quarter, and what it will cost
+**Client:** Bear Down Bank · **For:** VP Jordan Ellis · **Decision:** which customer group gets the Wildcat Rewards Card pilot mailing, and how many qualify
 
-**Business Question:** Which non-contactless cards should Bear Down Bank replace early this quarter to get the most impact for the least cost?
+**Business Question:** Which customer markets should Bear Down Bank prioritize to grow its Wildcat Rewards credit card portfolio?
 
-**Key Finding / Recommendation:** Replace the 355 non-contactless cards expiring April through December 2027 now, for $2,840. Of the bank's 1,693 non-contactless cards, the 1,253 expiring by March 2027 renew automatically within six months, so replacing them early would waste money. Of the 440 left, 81% expire in just 9 of 42 months, so one batch covers most of the problem. The other 85 cards don't expire until 2028 or later and can wait.
+**Key Finding / Recommendation:** Send the pilot to Texas, Colorado, Nevada and Utah, where credit card penetration is below 35%. Together, these states have 92 eligible customers out of 207 (44.44%). Eligibility requires a FICO score of at least 670, no existing Bear Down Bank credit card, and a debt-to-income ratio below 2.0. DC is also below 35% but has only one customer, so it's excluded.
 
-**Design Choice:** A quarterly bar chart with the three 2027 quarters in navy and everything else in gray, plus labeled bands showing 355 cards in this batch and 85 in a later one. Monthly bars spread 42 months across the axis and made the labels too small to read, and a table would have hidden the 2027 cluster the recommendation rests on.
+**Built with:** Tableau (relationships, FIXED LOD calculations, parameters, navigation buttons), Excel
 
-**Built with:** Tableau, Excel (5,802 cards across 2,000 customers)
-
-**Dashboard:** [View the Contactless Readiness Analysis on Tableau Public](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923951667150/ExploratoryDashboard)
+**Dashboard:** [View the Wildcat Rewards Card Growth Analysis on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardOffers/ExploratoryDashboard)
 
 ---
 
 ## 3. More Work
 
-### Product Pitch with Generative AI in Adobe Express
+### 3.1 Product Pitch with Generative AI in Adobe Express
 
 **Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** whether to approve a six-week first phase to plan the early replacement of 355 non-contactless cards before April 2027
 
@@ -72,7 +70,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **AI use:** Claude (Anthropic, Claude Opus 5.5), November 8 and November 16, 2026, used to refine slide text, find errors and typos, and review the deck.
 
-### Data Storytelling with Adobe Express
+### 3.2 Data Storytelling with Adobe Express
 
 **Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** whether to replace the 355 non-contactless cards expiring April through December 2027 early, for $2,840
 
@@ -88,19 +86,21 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **AI use:** Anthropic. (2026). Claude (Opus 5.5) [Large language model]. https://claude.ai. Used November 2, 2026, for logo design, page design ideas, and cross-checking calculations.
 
-### Wildcat Rewards Card Growth Analysis
+### 3.3 Card Portfolio Review: Contactless Readiness
 
-**Client:** Bear Down Bank · **For:** VP Jordan Ellis · **Decision:** which customer group gets the Wildcat Rewards Card pilot mailing, and how many qualify
+**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** which cards go in one early-replacement batch this quarter, and what it will cost
 
-**Business Question:** Which customer markets should Bear Down Bank prioritize to grow its Wildcat Rewards credit card portfolio?
+**Business Question:** Which non-contactless cards should Bear Down Bank replace early this quarter to get the most impact for the least cost?
 
-**Key Finding / Recommendation:** Send the pilot to Texas, Colorado, Nevada and Utah, where credit card penetration is below 35%. Together, these states have 92 eligible customers out of 207 (44.44%). Eligibility requires a FICO score of at least 670, no existing Bear Down Bank credit card, and a debt-to-income ratio below 2.0. DC is also below 35% but has only one customer, so it's excluded.
+**Key Finding / Recommendation:** Replace the 355 non-contactless cards expiring April through December 2027 now, for $2,840. Of the bank's 1,693 non-contactless cards, the 1,253 expiring by March 2027 renew automatically within six months, so replacing them early would waste money. Of the 440 left, 81% expire in just 9 of 42 months, so one batch covers most of the problem. The other 85 cards don't expire until 2028 or later and can wait.
 
-**Built with:** Tableau (relationships, FIXED LOD calculations, parameters, navigation buttons), Excel
+**Design Choice:** A quarterly bar chart with the three 2027 quarters in navy and everything else in gray, plus labeled bands showing 355 cards in this batch and 85 in a later one. Monthly bars spread 42 months across the axis and made the labels too small to read, and a table would have hidden the 2027 cluster the recommendation rests on.
 
-**Dashboard:** [View the Wildcat Rewards Card Growth Analysis on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardOffers/ExploratoryDashboard)
+**Built with:** Tableau, Excel (5,802 cards across 2,000 customers)
 
-### Southwest Office Solutions Account Portfolio Analysis
+**Dashboard:** [View the Contactless Readiness Analysis on Tableau Public](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923951667150/ExploratoryDashboard)
+
+### 3.4 Southwest Office Solutions Account Portfolio Analysis
 
 **Client:** Southwest Office Solutions · **For:** Director of Sales · **Decision:** how to tier and serve the company's accounts
 
@@ -112,7 +112,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **Dashboard:** [View the Account Portfolio Analysis on Tableau Public](https://public.tableau.com/views/Retail_Order_Analysis/AccountPortfolioDashboard)
 
-### E-Commerce Profitability Analysis
+### 3.5 E-Commerce Profitability Analysis
 
 **Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** which product subcategory gets the first margin-recovery review
 
@@ -130,7 +130,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **Power BI story:** [View my Power BI certificates on Tableau Public](https://public.tableau.com/views/PowerBI-DatacampTrainingCertificate/PowerBIStory) · [Certificates folder](https://github.com/Rishi1725/Data_visualization_portfolio_2026/tree/main/power-bi)
 
-### Introduction to Power BI
+### 4.1 Introduction to Power BI
 
 **Completion Date:** September 29, 2026 · **Provider:** DataCamp, in collaboration with Microsoft
 
@@ -142,7 +142,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 - **Interactive Reporting:** Filters, slicers and drill-downs help users investigate trends and compare business performance.
 - **Reporting Efficiency:** Integrated data modeling and visualization can reduce manual reporting work and simplify recurring updates.
 
-### Introduction to DAX in Power BI
+### 4.2 Introduction to DAX in Power BI
 
 **Completion Date:** October 4, 2026 · **Provider:** DataCamp
 
@@ -154,7 +154,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 - **Measures and Filter Context:** Measures recalculate based on the current report context, which supports interactive comparisons.
 - **Business Application:** Average price-cost differences help stakeholders compare products, within the costs included in the source data.
 
-### Data Visualization in Power BI
+### 4.3 Data Visualization in Power BI
 
 **Completion Date:** October 12, 2026 · **Provider:** DataCamp
 
@@ -166,18 +166,18 @@ This portfolio covers business intelligence, data analysis and visualization pro
 - **Visual Design:** Clear charts, focused KPIs and relevant filters help stakeholders see patterns without clutter.
 - **Business Application:** Comparing actual and target margins helps stakeholders monitor profitability goals.
 
-### Adobe Digital Academy
+### 4.4 Adobe Digital Academy
 
 - **Product Pitch with Generative AI in Adobe Express:** completed November 16, 2026
 - **Data Storytelling with Adobe Express:** completed November 2, 2026
 
 [Adobe work samples and badges](https://github.com/Rishi1725/Data_visualization_portfolio_2026/tree/main/adobe)
 
-### AI Fluency: Framework & Foundations
+### 4.5 AI Fluency: Framework & Foundations
 
 [Certificate](https://github.com/Rishi1725/Data_visualization_portfolio_2026/tree/main/ai)
 
-### Technical Skills
+### 4.6 Technical Skills
 
 **Business Intelligence:** Power BI report development and dashboard creation · Data modeling and table relationships · Interactive reporting for performance monitoring
 
