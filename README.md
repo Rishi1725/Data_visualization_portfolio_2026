@@ -38,7 +38,7 @@ This portfolio covers business intelligence, data analysis and visualization pro
 
 **Built with:** Tableau
 
-**Dashboard:** [View the Netflix dashboard on Tableau Public]([https://public.tableau.com/views/NetflixProject_17581284905350/MainDashboard](https://public.tableau.com/views/NetflixProject_17581284905350/MainMenu?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+**Dashboard:** [View the Netflix dashboard on Tableau Public]((https://public.tableau.com/views/NetflixProject_17581284905350/MainMenu?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### 2.3 Wildcat Rewards Card Growth Analysis
 
